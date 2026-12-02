@@ -1,0 +1,118 @@
+{
+ "id": "w298",
+ "repo": "hosaiitsusaishi",
+ "repository": "https://github.com/boku-kai/hosaiitsusaishi",
+ "title": "鵬斎逸才子",
+ "writer": "良寛",
+ "script": "行書・草書",
+ "era": "江戸後期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ry%C5%8Dkan_Taigu_%E8%89%AF%E5%AF%9B_-_Calligraphy_%E3%80%8C%E9%B5%AC%E9%BD%8B%E9%80%B8%E6%89%8D%E5%AD%90%E3%80%8D_%E6%9B%B8_-_2023.583.23.1,_.2_-_Metropolitan_Museum_of_Art.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ry%C5%8Dkan_Taigu_%E8%89%AF%E5%AF%9B_-_Calligraphy_%E3%80%8C%E9%B5%AC%E9%BD%8B%E9%80%B8%E6%89%8D%E5%AD%90%E3%80%8D_%E6%9B%B8_-_2023.583.23.1%2C_.2_-_Metropolitan_Museum_of_Art.jpg",
+   "width": 4000,
+   "height": 1921,
+   "license": "Public domain",
+   "artist": "Ryōkan",
+   "credit": "Metropolitan Museum of Art",
+   "description": "",
+   "date": "between 1758 and 1831date QS:P,+1500-00-00T00:00:00Z/6,P1319"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w298",
+   "title": "鵬斎逸才子 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Ry%C5%8Dkan_Taigu_%E8%89%AF%E5%AF%9B_-_Calligraphy_%E3%80%8C%E9%B5%AC%E9%BD%8B%E9%80%B8%E6%89%8D%E5%AD%90%E3%80%8D_%E6%9B%B8_-_2023.583.23.1%2C_.2_-_Metropolitan_Museum_of_Art.jpg",
+   "credit": "Wikimedia Commons 「Ryōkan Taigu 良寛 - Calligraphy 「鵬齋逸才子」 書 - 2023.583.23.1, .2 - Metropolitan Museum of Art.jpg」 Ryōkan / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w298/images/001.jpg",
+     "thumb": "books/cm-w298/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4000,
+     "height": 1921,
+     "rect": [
+      3297,
+      317,
+      486,
+      1322
+     ]
+    },
+    {
+     "file": "books/cm-w298/images/001.jpg",
+     "thumb": "books/cm-w298/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4000,
+     "height": 1921,
+     "rect": [
+      2661,
+      321,
+      530,
+      1318
+     ]
+    },
+    {
+     "file": "books/cm-w298/images/001.jpg",
+     "thumb": "books/cm-w298/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4000,
+     "height": 1921,
+     "rect": [
+      2049,
+      325,
+      534,
+      1318
+     ]
+    },
+    {
+     "file": "books/cm-w298/images/001.jpg",
+     "thumb": "books/cm-w298/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4000,
+     "height": 1921,
+     "rect": [
+      1437,
+      325,
+      530,
+      1318
+     ]
+    },
+    {
+     "file": "books/cm-w298/images/001.jpg",
+     "thumb": "books/cm-w298/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4000,
+     "height": 1921,
+     "rect": [
+      821,
+      317,
+      538,
+      1326
+     ]
+    },
+    {
+     "file": "books/cm-w298/images/001.jpg",
+     "thumb": "books/cm-w298/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4000,
+     "height": 1921,
+     "rect": [
+      225,
+      317,
+      486,
+      1326
+     ]
+    }
+   ]
+  }
+ ]
+}
